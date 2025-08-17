@@ -72,6 +72,6 @@ app.post("/clear", (req, res) => {
   res.redirect("/");
 });
 
-app.listen(port, () => {
-  console.log(`Monami running at http://localhost:${port}`);
+app.listen(port, "0.0.0.0", () => {
+  console.log(`Monami running on port ${port}`);
 });
